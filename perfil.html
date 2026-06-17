@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Perfil</title>
+    <link rel="stylesheet" href="./css/painel.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+
+<body>
+
+<div class="topo">
+
+    <div class="decoracao-esquerda">
+        <div class="quad1"></div>
+        <div class="quad2"></div>
+    </div>
+
+    <div class="usuario">
+
+        <div class="icone-usuario">
+            <i class="fa-solid fa-user"></i>
+        </div>
+
+        <a href="perfil.html" id="nomeUsuario">
+            Usuário
+        </a>
+
+    </div>
+
+    <div class="logos">
+        <img src="./img/saude-online2.png" alt="">
+        <img src="./img/hidrolandia.png" alt="">
+    </div>
+
+    <div class="decoracao-direita">
+        <div class="quad1"></div>
+        <div class="quad2"></div>
+    </div>
+
+</div>
+
+<section class="perfil-container">
+
+    <div class="card-perfil">
+
+        <h2>MEUS DADOS</h2>
+
+        <div class="caixa-dado">
+            <strong>Email</strong>
+            <span id="email"></span>
+        </div>
+
+        <div class="caixa-dado">
+            <strong>Nome</strong>
+            <span id="nome"></span>
+        </div>
+
+        <div class="caixa-dado">
+            <strong>Endereço</strong>
+            <span id="endereco"></span>
+        </div>
+
+        <div class="caixa-dado">
+            <strong>CPF</strong>
+            <span id="cpf"></span>
+        </div>
+
+        <div class="decoracao-card">
+            <div class="q-card1"></div>
+            <div class="q-card2"></div>
+        </div>
+
+    </div>
+
+<div class="card-perfil">
+
+    <h2>CONSULTAS</h2>
+
+    <div class="caixa-dado-consulta">
+
+        <div class="texto-consulta">
+            <span id="textoProxima">Próxima consulta: --</span>
+        </div>
+
+        <div class="seta-consulta" id="abrirProxima">⌄</div>
+
+    </div>
+
+    <div class="conteudo-info" id="conteudoProxima"></div>
+
+        <div class="caixa-dado-consulta">
+
+            <div class="texto-consulta">
+                <span id="textoQuantidade">Quantidade de consultas: 0</span>
+            </div>
+
+            <div class="seta-consulta" id="abrirQuantidade">⌄ </div>
+
+        </div>
+
+        <div class="conteudo-info" id="conteudoQuantidade"></div>
+
+    </div>
+
+</div>
+
+</section>
+
+<footer class="rodape">
+    <p>© 2026 Saúde Online • Prefeitura de Hidrolândia</p>
+</footer>
+
+<script type="module" src="./js/perfil.js"></script>
+
+</body>
+</html>

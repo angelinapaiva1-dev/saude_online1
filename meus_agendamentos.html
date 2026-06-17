@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meus Agendamentos</title>
+    <link rel="stylesheet" href="./css/painel.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+
+<body>
+
+    <div class="topo">
+
+        <div class="decoracao-esquerda">
+            <div class="quad1"></div>
+            <div class="quad2"></div>
+        </div>
+
+        <div class="usuario">
+
+            <div class="icone-usuario">
+                <i class="fa-solid fa-user"></i>
+            </div>
+
+            <a href="perfil.html" id="nomeUsuario">
+                Usuário
+            </a>
+
+        </div>
+
+        <div class="logos">
+
+            <img src="./img/saude-online2.png" alt="">
+            <img src="./img/hidrolandia.png" alt="">
+
+        </div>
+
+        <div class="decoracao-direita">
+            <div class="quad1"></div>
+            <div class="quad2"></div>
+        </div>
+
+    </div>
+
+    <h1 class="titulo"> MEUS AGENDAMENTOS</h1>
+
+    <div id="listaAgendamentos" class="lista-agendamentos">
+
+        <!--
+        Os cards serão criados
+        automaticamente pelo JS
+        -->
+
+    </div>
+
+    <div id="modalConfirmacao" class="modal-overlay">
+
+    <div class="modal-box">
+
+        <h2 id="tituloModal">Confirmação</h2>
+        <p id="mensagemModal">Mensagem</p>
+
+        <div class="modal-botoes">
+
+            <button
+                id="btnCancelarModal"
+                class="btn-modal cancelar">
+                Cancelar
+            </button>
+
+            <button
+                id="btnConfirmarModal"
+                class="btn-modal confirmar">
+                Confirmar
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+
+<footer class="rodape">
+    <p>© 2026 Saúde Online • Prefeitura de Hidrolândia</p>
+</footer>
+
+    <script
+        type="module"
+        src="./js/meus_agendamentos.js"
+    ></script>
+
+</body>
+</html>

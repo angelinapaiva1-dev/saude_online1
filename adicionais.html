@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Informações Adicionais</title>
+    <link rel="stylesheet" href="./css/painel.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+
+<body>
+
+<div class="topo">
+
+    <div class="decoracao-esquerda">
+        <div class="quad1"></div>
+        <div class="quad2"></div>
+    </div>
+
+    <div class="usuario">
+
+        <div class="icone-usuario">
+            <i class="fa-solid fa-user"></i>
+        </div>
+
+        <a href="perfil.html" id="nomeUsuario">
+            Usuário
+        </a>
+
+    </div>
+
+    <div class="logos">
+        <img src="./img/saude-online2.png" alt="">
+        <img src="./img/hidrolandia.png" alt="">
+    </div>
+
+    <div class="decoracao-direita">
+        <div class="quad1"></div>
+        <div class="quad2"></div>
+    </div>
+
+</div>
+
+<h1 class="titulo-pagina-info">
+    INFORMAÇÕES IMPORTANTES
+</h1>
+
+<p class="subtitulo-info">
+    Dados importantes da unidade de saúde para você
+</p>
+<section class="container-info">
+
+    <div class="info-card localizacao">
+
+        <div class="info-icon vermelho">
+            <i class="fa-solid fa-location-dot"></i>
+        </div>
+
+        <h2>LOCALIZAÇÃO</h2>
+
+        <p>
+            Rua das Acácias, 245<br>
+            Centro<br>
+            Santa Quitéria - CE
+        </p>
+
+    </div>
+
+    <div class="info-card contato">
+
+        <div class="info-icon verde">
+            <i class="fa-solid fa-phone"></i>
+        </div>
+
+        <h2>CONTATO</h2>
+
+        <p>
+            Telefone: (88) 3456-7890<br>
+
+            WhatsApp: (88) 99876-5432
+        </p>
+
+    </div>
+
+    <div class="info-card email">
+
+        <div class="info-icon amarelo">
+            <i class="fa-regular fa-envelope"></i>
+        </div>
+
+        <h2>E-MAIL</h2>
+
+        <p>
+            contato@postovidamelhor.com.br<br>
+
+            agendamento@postodesaude.com.br
+        </p>
+
+    </div>
+
+    <div class="info-card horarios card-grande">
+
+        <div class="info-icon laranja">
+            <i class="fa-regular fa-clock"></i>
+        </div>
+
+        <h2>HORÁRIOS</h2>
+
+        <p>
+            Atendimento de Segunda a Sexta-feira<br>
+
+            • Manhã: 07h00 às 11h00<br>
+
+            • Tarde: 13h00 às 17h00
+        </p>
+
+    </div>
+
+    <div class="info-card telefones">
+
+        <div class="info-icon azul">
+            <i class="fa-solid fa-heart-pulse"></i>
+        </div>
+
+        <h2>TELEFONES ÚTEIS</h2>
+
+        <p>
+            SAMU: 192<br>
+
+            Bombeiros: 193
+        </p>
+
+    </div>
+
+
+
+</section>
+
+<footer class="rodape">
+    <p>© 2026 Saúde Online • Prefeitura de Hidrolândia</p>
+</footer>
+
+<script>
+const nome =
+localStorage.getItem("nomeUsuario");
+
+if(nome){
+
+    document.getElementById(
+        "nomeUsuario"
+    ).textContent = nome;
+
+}
+</script>
+
+</body>
+</html>

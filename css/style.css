@@ -1,0 +1,539 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;700&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:#f5f5f5;
+}
+
+.container-principal{
+    width: 100%;
+    min-height: 100vh;
+    background: #f5f5f5;
+    position: relative;
+    overflow: hidden;
+}
+
+header{
+    padding:20px 0;
+}
+
+.interface{
+    width:90%;
+    margin:auto;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.logo{
+    display:flex;
+    align-items:center;
+    gap:15px;
+}
+
+.logo img:first-child{
+    width:140px;
+    height:70px;
+    object-fit:contain;
+}
+
+.logo img:last-child{
+    width:70px;
+    height:70px;
+    object-fit:contain;
+}
+
+.menu-area{
+    display:flex;
+    align-items:center;
+    gap:30px;
+}
+
+.menu-desktop ul{
+    display:flex;
+    gap:25px;
+    list-style:none;
+    flex-wrap:wrap;
+}
+
+.menu-desktop a{
+    text-decoration:none;
+    color:#333;
+    font-size:14px;
+}
+
+.menu-desktop span{
+    font-size:10px;
+}
+
+.btn-entrar{
+    background:#2a46ff;
+    color:white;
+    border:none;
+    padding:12px 28px;
+    cursor:pointer;
+}
+
+.hero{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:60px;
+    min-height:550px;
+    padding:40px 60px;
+}
+
+.hero-texto{
+    max-width:600px;
+    text-align:center;
+    z-index:2;
+    margin-top:-140px;
+}
+
+.hero-texto h1{
+    font-size:clamp(32px, 5vw, 60px);
+    color:#001f8f;
+    margin-bottom:10px;
+
+}
+
+.hero-texto span{
+    color:#2a46ff;
+}
+
+.hero-texto p{
+    margin-top:0;
+    margin-bottom:30px;
+    font-size:22px;
+    line-height:1.6;
+
+}
+
+.btn-cadastro{
+    background:#2a46ff;
+    color:white;
+    border:none;
+    padding:15px 90px;
+    cursor:pointer;
+}
+
+.btn-cadastro,
+.btn-entrar,
+.card-cadastro button{
+    border-radius:8px;
+    transition:.3s;
+}
+
+.btn-cadastro:hover,
+.btn-entrar:hover,
+.card-cadastro button:hover{
+    opacity:.9;
+}
+
+.hero-imagem{
+    z-index:2;
+}
+
+.hero-imagem img{
+    width:650px;
+    max-width:100%;
+    height:auto;
+}
+
+.formas-esquerda{
+    position:absolute;
+    left:0;
+    bottom:0;
+    width:320px;
+    height:220px;
+    background:#2a46ff;
+    clip-path:polygon(0 0,30% 65%,100% 100%,0 100%);
+}
+
+.formas-esquerda::before{
+    content:"";
+    position:absolute;
+    left:50px;
+    bottom:0;
+    width:170px;
+    height:120px;
+    background:#1838d8;
+    clip-path:polygon(0 100%,40% 20%,100% 100%);
+}
+
+.formas-esquerda::after{
+    content:"";
+    position:absolute;
+    left:0;
+    bottom:0;
+    width:90px;
+    height:90px;
+    background:#3255ff;
+    clip-path:polygon(0 0,100% 100%,0 100%);
+}
+
+.formas-direita{
+    position:absolute;
+    right:0;
+    bottom:0;
+    width:320px;
+    height:260px;
+    background:#2a46ff;
+    clip-path:polygon(100% 0,65% 100%,100% 100%);
+}
+
+.formas-direita::before{
+    content:"";
+    position:absolute;
+    right:50px;
+    bottom:0;
+    width:170px;
+    height:120px;
+    background:#1838d8;
+    clip-path:polygon(0 100%,60% 20%,100% 100%);
+}
+
+.formas-direita::after{
+    content:"";
+    position:absolute;
+    right:0;
+    bottom:0;
+    width:100px;
+    height:120px;
+    background:#3255ff;
+    clip-path:polygon(100% 0,0 100%,100% 100%);
+}
+
+.cadastro-page{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:120px;
+    min-height:85vh;
+    position:relative;
+    z-index:2;
+}
+
+.texto-cadastro{
+    position:relative;
+    text-align:center;
+    max-width:500px;
+}
+
+.texto-cadastro img{
+    width:90px;
+    margin:0 5px 20px;
+}
+
+.texto-cadastro h1{
+    font-size:clamp(32px, 5vw, 60px);
+    color:#001f8f;
+}
+
+.texto-cadastro span{
+    color:#2a46ff;
+}
+
+.texto-cadastro p{
+    font-size:22px;
+    margin-top:15px;
+}
+
+.card-cadastro{
+    width:420px;
+    background:#d8dde0;
+    padding:40px;
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+    border-radius:8px;
+}
+
+
+.card-cadastro h2{
+    text-align:center;
+    color:#2a46ff;
+    margin-bottom:25px;
+}
+
+.card-cadastro input{
+    width:100%;
+    height:50px;
+    border:none;
+    margin-bottom:15px;
+    padding-left:15px;
+    border-radius:6px;
+}
+
+.card-cadastro button{
+    width:100%;
+    height:50px;
+    border:none;
+    background:#2a46ff;
+    color:white;
+    cursor:pointer;
+}
+
+.card-cadastro a{
+    display:block;
+    text-align:center;
+    margin-top:20px;
+    text-decoration:none;
+}
+
+.logo-cadastro{
+    position:absolute;
+    top:20px;
+    left:5%;
+    display:flex;
+    align-items:center;
+    gap:15px;
+    z-index:10;
+}
+
+.logo-cadastro img:first-child{
+    width:140px;
+    height:70px;
+    object-fit:contain;
+}
+
+.logo-cadastro img:last-child{
+    width:70px;
+    height:70px;
+    object-fit:contain;
+}
+
+.conteudo-acessibilidade{
+    position:relative;
+    z-index:2;
+    max-width:900px;
+    margin-left:100px;
+    margin-top:10px;
+}
+
+.conteudo-acessibilidade h1{
+    color:#4d63e6;
+    font-size:30px;
+    margin-bottom:5px;
+}
+
+.conteudo-acessibilidade p{
+    font-size:18px;
+    color:#333;
+    line-height:1.6;
+}
+
+.conteudo-acessibilidade ul{
+    margin-left:30px;
+    margin-top:10px;
+    margin-bottom:20px;
+}
+
+.conteudo-acessibilidade li{
+    font-size:18px;
+    color:#333;
+    line-height:1.8;
+}
+
+ul.lista-traco li::before{
+    content: "- "; /* Adiciona o traço antes do texto */
+}
+
+.conteudo-home{
+    position:relative;
+    z-index:2;
+    max-width:900px;
+    margin-left:100px;
+    margin-top:10px;
+}
+
+.conteudo-home h1{
+    color:#4d63e6;
+    font-size:36px;
+    margin-bottom:10px;
+}
+
+.conteudo-home p{
+    font-size:18px;
+    color:#333;
+    line-height:1.7;
+    margin-bottom:15px;
+}
+
+.conteudo-home ul{
+    margin-left:30px;
+    margin-top:5px;
+    margin-bottom:0px;
+}
+
+.conteudo-home li{
+    font-size:18px;
+    color:#333;
+    line-height:1.8;
+}
+
+ul.lista-traco{
+    list-style-type:none;
+}
+
+/*responsivo*/
+
+/* Tablets */
+@media (max-width: 1024px){
+    .hero{
+        gap:40px;
+        padding:40px;
+    }
+    .hero-texto h1{
+        font-size:50px;
+    }
+    .hero-imagem img{
+        width:500px;
+    }
+}
+
+/* Tablets menores */
+@media (max-width: 900px){
+    .hero{
+        flex-direction:column;
+        text-align:center;
+        padding:40px 20px;
+        gap:30px;
+    }
+    .hero-texto{
+        margin-top:0;
+        max-width:100%;
+    }
+    .hero-texto h1{
+        font-size:40px;
+    }
+    .hero-texto p{
+        font-size:18px;
+    }
+    .hero-imagem img{
+        width:100%;
+        max-width:450px;
+    }
+    .cadastro-page{
+        flex-direction:column;
+        align-items:center;
+        gap:40px;
+        padding:30px 20px;
+    }
+    .texto-cadastro{
+        max-width:100%;
+    }
+    .texto-cadastro h1{
+        font-size:40px;
+    }
+    .texto-cadastro p{
+        font-size:18px;
+    }
+    .card-cadastro{
+        width:100%;
+        max-width:420px;
+        padding:25px;
+    }
+    .conteudo-home,
+    .conteudo-acessibilidade{
+        max-width:100%;
+        margin:20px;
+    }
+    .conteudo-home h1,
+    .conteudo-acessibilidade h1{
+        font-size:28px;
+    }
+    .conteudo-home p,
+    .conteudo-home li,
+    .conteudo-acessibilidade p,
+    .conteudo-acessibilidade li{
+        font-size:16px;
+    }
+    .logo-cadastro{
+        position:static;
+        justify-content:center;
+        margin-bottom:20px;
+    }
+    .interface{
+        flex-direction:column;
+        gap:20px;
+    }
+    .menu-area{
+        flex-direction:column;
+        gap:15px;
+    }
+    .menu-desktop ul{
+        flex-wrap:wrap;
+        justify-content:center;
+    }
+    .formas-esquerda,
+    .formas-direita{
+        display:none;
+    }
+}
+
+/* Celulares */
+@media (max-width: 600px){
+    .logo img:first-child,
+    .logo-cadastro img:first-child{
+        width:110px;
+        height:auto;
+    }
+    .logo img:last-child,
+    .logo-cadastro img:last-child{
+        width:55px;
+        height:auto;
+    }
+    .hero-texto h1{
+        font-size:32px;
+    }
+    .hero-texto p{
+        font-size:16px;
+    }
+    .btn-cadastro{
+        width:100%;
+        padding:15px;
+    }
+    .btn-entrar{
+        width:100%;
+    }
+    .texto-cadastro h1{
+        font-size:32px;
+    }
+    .texto-cadastro p{
+        font-size:16px;
+    }
+    .card-cadastro{
+        padding:20px;
+    }
+    .conteudo-home h1,
+    .conteudo-acessibilidade h1{
+        font-size:24px;
+    }
+    .menu-area{
+    width:100%;
+    }
+    .btn-entrar{
+    max-width:250px;
+    }
+}
+
+/* Celulares muito pequenos */
+@media (max-width: 400px){
+    .hero-texto h1{
+        font-size:28px;
+    }
+    .texto-cadastro h1{
+        font-size:28px;
+    }
+    .menu-desktop ul{
+        gap:10px;
+    }
+    .menu-desktop a{
+        font-size:12px;
+    }
+}

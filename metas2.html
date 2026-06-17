@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Metas de Saúde</title>
+    <link rel="stylesheet" href="./css/painel.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+
+<body>
+
+<div class="topo">
+
+    <div class="decoracao-esquerda">
+        <div class="quad1"></div>
+        <div class="quad2"></div>
+    </div>
+
+    <div class="usuario">
+
+        <div class="icone-usuario">
+            <i class="fa-solid fa-user"></i>
+        </div>
+
+        <a href="perfil.html" id="nomeUsuario">
+            Carregando...
+        </a>
+
+    </div>
+
+    <div class="logos">
+        <img src="./img/saude-online2.png" alt="">
+        <img src="./img/hidrolandia.png" alt="">
+    </div>
+
+    <div class="decoracao-direita">
+        <div class="quad1"></div>
+        <div class="quad2"></div>
+    </div>
+
+</div>
+
+<h1 class="titulo-pagina-info">METAS DE SAÚDE</h1>
+
+<div class="metas-container">
+
+    <!-- ESTATÍSTICAS -->
+
+    <section class="stats">
+
+        <!-- SEQUÊNCIA -->
+
+        <div
+            class="box"
+            onclick="mostrarSequencia()"
+            style="cursor:pointer">
+
+            <span class="icone-status">
+                <i class="fa-solid fa-fire"></i>
+            </span>
+
+            <h3 id="sequencia">0</h3>
+
+            <p>Dias de Sequência</p>
+
+        </div>
+
+        <!-- CONQUISTAS -->
+
+        <div
+            class="box"
+            onclick="mostrarConquistas()"
+            style="cursor:pointer">
+
+            <span class="icone-status">
+                <i class="fa-solid fa-trophy"></i>
+            </span>
+
+            <h3 id="conquistas">0</h3>
+
+            <p>Conquistas</p>
+
+        </div>
+
+    </section>
+
+    <!-- METAS -->
+
+    <section
+        class="metas-cards"
+        id="gridMetas">
+
+        <!-- Os cards serão criados pelo JavaScript -->
+
+    </section>
+
+</div>
+
+    <script
+        type="module"
+        src="./js/meus_agendamentos.js"
+    ></script>
+
+<footer class="rodape">
+    <p>© 2026 Saúde Online • Prefeitura de Hidrolândia</p>
+</footer>
+
+
+<script type="module" src="./js/metas2.js"></script>
+
+</body>
+</html>

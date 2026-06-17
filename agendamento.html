@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agendamento</title>
+    <link rel="stylesheet" href="./css/painel.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+
+<body>
+
+<div class="topo">
+
+    <div class="decoracao-esquerda">
+        <div class="quad1"></div>
+        <div class="quad2"></div>
+    </div>
+
+    <div class="usuario">
+
+        <div class="icone-usuario">
+            <i class="fa-solid fa-user"></i>
+        </div>
+
+        <a href="perfil.html" id="nomeUsuario">
+            Usuário
+        </a>
+
+    </div>
+
+    <div class="logos">
+
+        <img src="./img/saude-online2.png" alt="">
+        <img src="./img/hidrolandia.png" alt="">
+
+    </div>
+
+    <div class="decoracao-direita">
+        <div class="quad1"></div>
+        <div class="quad2"></div>
+    </div>
+
+</div>
+
+<section class="container-medicos"> 
+
+    <div class="card-medico">
+
+        <div class="nome-medico">
+            Ricardo
+            <span>⌄</span>
+        </div>
+
+        <h2>MÉDICO GERAL</h2>
+
+        <button onclick="agendarProfissional('Ricardo')">
+            AGENDAR
+        </button>
+
+    </div>
+
+    <div class="card-medico">
+
+        <div class="nome-medico">
+            Thays
+            <span>⌄</span>
+        </div>
+
+        <h2>GINECOLOGISTA</h2>
+
+        <button onclick="agendarProfissional('Thays')">
+            AGENDAR
+        </button>
+
+    </div>
+
+    <div class="card-medico">
+
+        <div class="nome-medico">
+            Chaguinha
+            <span>⌄</span>
+        </div>
+
+        <h2>FISIOTERAPEUTA</h2>
+
+        <button onclick="agendarProfissional('Chaguinha')">
+            AGENDAR
+        </button>
+
+    </div>
+
+    <div class="card-medico">
+
+        <div class="nome-medico">
+            Odalice
+            <span>⌄</span>
+        </div>
+
+        <h2>DENTISTA</h2>
+
+        <button onclick="agendarProfissional('Odalice')">
+            AGENDAR
+        </button>
+
+    </div>
+
+    <div class="card-medico">
+
+        <div class="nome-medico">
+            Vitória
+            <span>⌄</span>
+        </div>
+
+        <h2>ENFERMEIRA</h2>
+
+        <button onclick="agendarProfissional('Vitória')">
+            AGENDAR
+        </button>
+
+    </div>
+
+    <div class="card-medico">
+
+        <div class="nome-medico">
+            Marcela
+            <span>⌄</span>
+        </div>
+
+        <h2>FONOAUDIÓLOGA</h2>
+
+        <button onclick="agendarProfissional('Marcela')">
+            AGENDAR
+        </button>
+
+    </div>
+
+</section>
+
+<footer class="rodape">
+    <p>© 2026 Saúde Online • Prefeitura de Hidrolândia</p>
+</footer>
+
+
+<script>
+
+const nomeUsuario =
+    localStorage.getItem("nomeUsuario");
+
+if(nomeUsuario){
+
+    document.getElementById(
+        "nomeUsuario"
+    ).textContent = nomeUsuario;
+
+}
+
+function agendarProfissional(profissional){
+
+    localStorage.setItem(
+        "profissionalConsulta",
+        profissional
+    );
+
+    window.location.href =
+        "agendando.html";
+
+}
+
+</script>
+
+</body>
+</html>

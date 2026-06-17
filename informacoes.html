@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Informações Pessoais</title>
+    <link rel="stylesheet" href="./css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+<body>
+
+<div class="container-principal">
+
+    <div class="formas-esquerda"></div>
+    <div class="formas-direita"></div>
+
+    <header>
+        <div class="interface">
+
+            <div class="logo">
+                <img src="./img/hidrolandia.png" alt="">
+                <img src="./img/saude-online.png" alt="">
+            </div>
+
+        </div>
+    </header>
+
+    <section class="cadastro-page">
+
+        <div class="texto-cadastro">
+
+            <h1>
+                Bem Vindo à <br>
+                <span>SAÚDE ONLINE</span>
+            </h1>
+
+            <p>
+                Cadastre-se gratuitamente para acessar todos os recursos da plataforma, organizar suas informações e 
+                aproveitar uma experiência personalizada. O processo é rápido, seguro e leva apenas alguns minutos.
+
+            </p>
+
+        </div>
+
+        <div class="card-cadastro">
+
+            <h2>INFORMAÇÕES<br>PESSOAIS</h2>
+
+            <form id="formInformacoes">
+
+                <input
+                    type="text"
+                    id="nome"
+                    placeholder="DIGITE SEU NOME"
+                    required
+                >
+
+                <input
+                    type="text"
+                    id="endereco"
+                    placeholder="DIGITE SEU ENDEREÇO"
+                    required
+                >
+
+                <input
+                    type="text"
+                    id="cpf"
+                    placeholder="DIGITE SEU CPF"
+                    maxlength="14"
+                    required
+                >
+
+                <button type="submit">CONTINUE</button>
+
+            </form>
+
+        </div>
+
+    </section>
+
+</div>
+
+<footer class="rodape">
+    <p>© 2026 Saúde Online • Prefeitura de Hidrolândia</p>
+</footer>
+
+<script type="module" src="./js/informacoes.js"></script>
+
+</body>
+</html>
